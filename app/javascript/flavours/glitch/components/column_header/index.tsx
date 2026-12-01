@@ -20,6 +20,7 @@ import { useAppHistory } from '@/flavours/glitch/components/router';
 import { Tooltip } from '@/flavours/glitch/components/tooltip';
 import { getColumnSkipLinkId } from '@/flavours/glitch/features/ui/components/skip_links';
 import { useBreakpoint } from '@/flavours/glitch/features/ui/hooks/useBreakpoint';
+import { useColumnsContext } from '@/flavours/glitch/features/ui/util/columns_context';
 import { useResizeObserver } from '@/flavours/glitch/hooks/useObserver';
 import { openMobileMenu } from '@/flavours/glitch/reducers/slices/navigation';
 import { useAppDispatch } from '@/flavours/glitch/store';
@@ -211,7 +212,9 @@ const MobileMenuButton: React.FC = () => {
 
   const isMobile = useBreakpoint('openable');
 
-  if (!isMobile) {
+  const { multiColumn } = useColumnsContext();
+
+  if (!isMobile || multiColumn) {
     return null;
   }
 
