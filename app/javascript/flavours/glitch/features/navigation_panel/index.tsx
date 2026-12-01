@@ -60,16 +60,24 @@ interface NavigationPanelProps {
   multiColumn?: boolean;
   collapsed?: boolean;
   onToggleCollapsed?: () => void;
+  shouldFocusToggleButtonRef?: React.RefObject<boolean>;
 }
 
 export const NavigationPanel: React.FC<NavigationPanelProps> = (props) => {
-  const { mode = 'static', multiColumn, collapsed, onToggleCollapsed } = props;
+  const {
+    mode = 'static',
+    multiColumn,
+    collapsed,
+    onToggleCollapsed,
+    shouldFocusToggleButtonRef,
+  } = props;
 
   if (mode === 'static' && collapsed) {
     return (
       <CollapsedNavigationPanel
         multiColumn={multiColumn}
         onToggleCollapsed={onToggleCollapsed}
+        shouldFocusToggleButtonRef={shouldFocusToggleButtonRef}
       />
     );
   } else {
@@ -82,6 +90,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
   mode = 'static',
   multiColumn,
   onToggleCollapsed,
+  shouldFocusToggleButtonRef,
 }) => {
   const intl = useIntl();
   const { signedIn, permissions } = useIdentity();
@@ -131,6 +140,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
         siteName={siteName}
         isStuck={!isScrolledToTop}
         onToggleCollapsed={onToggleCollapsed}
+        shouldFocusToggleButtonRef={shouldFocusToggleButtonRef}
         mode={mode}
       />
       {signedIn && (
