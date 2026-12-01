@@ -13,7 +13,6 @@ import { Button, IconButton } from '@/flavours/glitch/components/button';
 import { Menu, MenuList, MenuTrigger } from '@/flavours/glitch/components/menu';
 import { FOCUS_TARGET } from '@/flavours/glitch/components/navigation_focus_target';
 import { ComposeButton } from '@/flavours/glitch/features/compose/trigger';
-import { useCloseOnHistoryBack } from '@/flavours/glitch/hooks/useCloseOnHistoryBack';
 import { useIdentity } from '@/flavours/glitch/identity_context';
 import {
   registrationsOpen,
@@ -241,16 +240,6 @@ const SlideOutNavigation: React.FC = () => {
   useEffect(() => {
     dispatch(closeMobileMenu());
   }, [pathWithSearch, dispatch]);
-
-  // Close after browser back navigation
-  useCloseOnHistoryBack(
-    () => {
-      dispatch(closeMobileMenu());
-    },
-    {
-      active: isOpen,
-    },
-  );
 
   return (
     <div

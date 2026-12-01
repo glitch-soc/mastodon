@@ -20,7 +20,6 @@ import { isIPad } from '@react-aria/utils';
 import type { IconButtonProps } from '@/flavours/glitch/components/button';
 import { IconButton } from '@/flavours/glitch/components/button';
 import { useBodyScrollLock } from '@/flavours/glitch/hooks/useBodyScrollLock';
-import { useCloseOnHistoryBack } from '@/flavours/glitch/hooks/useCloseOnHistoryBack';
 import { useConfirmBeforePageClose } from '@/flavours/glitch/hooks/useConfirmBeforePageClose';
 import { useViewportSize } from '@/flavours/glitch/hooks/useViewportSize';
 import { useIdentity } from '@/flavours/glitch/identity_context';
@@ -148,12 +147,7 @@ export const ComposeButton: React.FC<{
 
   useConfirmBeforePageClose(isComposerChanged && displayState !== 'hidden');
   useBodyScrollLock(isShowing);
-  useCloseOnHistoryBack(
-    () => {
-      dispatch(closeOrMinimizeComposer());
-    },
-    { active: isShowing },
-  );
+
   const rootRef = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const nodes = rootRef.current?.parentElement?.childNodes;
@@ -184,8 +178,9 @@ export const ComposeButton: React.FC<{
       }
     };
   }, [isShowing]);
+
   const handleOverlayClick = useCallback(() => {
-    dispatch(minimizeComposerToggle());
+    dispatch(closeOrMinimizeComposer());
   }, [dispatch]);
 
   const { signedIn } = useIdentity();

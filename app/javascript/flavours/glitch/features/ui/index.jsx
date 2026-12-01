@@ -34,7 +34,7 @@ import { fetchServer, fetchServerTranslationLanguages } from '../../actions/serv
 import { expandHomeTimeline } from '../../actions/timelines';
 import { initialState, forceSingleColumn, me, owner, singleUserMode, trendsEnabled, landingPage, localLiveFeedAccess, disableHoverCards, domain } from '../../initial_state';
 
-import { openNewComposer } from '@/flavours/glitch/reducers/slices/composer';
+import { minimizeComposerToggle, openNewComposer } from '@/flavours/glitch/reducers/slices/composer';
 
 import { BundleColumnError } from './components/bundle_column_error';
 import { UploadArea } from './components/upload_area';
@@ -512,9 +512,13 @@ class UI extends PureComponent {
     this.node = c;
   };
 
-  handleHotkeyNew = e => {
+  handleHotkeyToggleCompose = e => {
     e.preventDefault();
+    this.props.dispatch(minimizeComposerToggle());
+  };
 
+  handleHotkeyStartNewPost = e => {
+    e.preventDefault();
     this.props.dispatch(openNewComposer());
   };
 
@@ -533,10 +537,6 @@ class UI extends PureComponent {
     } else {
       this.props.history.push('/search', { focusTarget: FOCUS_TARGET.SEARCH });
     }
-  };
-
-  handleHotkeyForceNew = e => {
-    this.props.dispatch(openNewComposer({ force: true }));
   };
 
   handleHotkeyFocusColumn = e => {
@@ -657,9 +657,9 @@ class UI extends PureComponent {
 
     const handlers = {
       help: this.handleHotkeyToggleHelp,
-      new: this.handleHotkeyNew,
+      new: this.handleHotkeyToggleCompose,
       search: this.handleHotkeySearch,
-      forceNew: this.handleHotkeyForceNew,
+      forceNew: this.handleHotkeyStartNewPost,
       newMessage: this.handleHotkeyNewMessage,
       focusColumn: this.handleHotkeyFocusColumn,
       focusLoadMore: this.handleHotkeyLoadMore,
