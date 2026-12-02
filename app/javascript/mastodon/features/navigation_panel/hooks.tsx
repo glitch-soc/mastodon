@@ -50,6 +50,17 @@ export function useFollowedHashtags() {
   return { followedHashtags: tags };
 }
 
+export function useNotificationsCount() {
+  const unreadNotificationsCount = useAppSelector(
+    selectUnreadNotificationGroupsCount,
+  );
+  const { signedIn } = useIdentity();
+
+  const { unreadAnnouncementCount } = useHasAnnouncements({ fetch: signedIn });
+
+  return unreadNotificationsCount + unreadAnnouncementCount;
+}
+
 export function useFollowRequestsCount({
   fetch = true,
 }: { fetch?: boolean } = {}) {
@@ -70,20 +81,6 @@ export function useFollowRequestsCount({
   }, [dispatch, fetch]);
 
   return followRequestsCount;
-}
-
-export function useNotificationsCount() {
-  const unreadNotificationsCount = useAppSelector(
-    selectUnreadNotificationGroupsCount,
-  );
-  const { signedIn } = useIdentity();
-  const followRequestsCount = useFollowRequestsCount({ fetch: signedIn });
-
-  const { unreadAnnouncementCount } = useHasAnnouncements({ fetch: signedIn });
-
-  return (
-    unreadNotificationsCount + followRequestsCount + unreadAnnouncementCount
-  );
 }
 
 const isFediverseFeedsLinkActive = (
