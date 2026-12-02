@@ -7,7 +7,7 @@ import { insertEmojiCompose } from '@/flavours/glitch/actions/compose';
 import type { OnEmojiPick } from '@/flavours/glitch/components/emoji/picker';
 import { normalizeKey } from '@/flavours/glitch/components/hotkeys/utils';
 import {
-  closeComposer,
+  closeOrMinimizeComposer,
   getComposerTextarea,
   submitComposer,
 } from '@/flavours/glitch/reducers/slices/composer';
@@ -118,7 +118,7 @@ function useComposeHandlers({
       }
 
       if (!event.defaultPrevented) {
-        dispatch(closeComposer());
+        dispatch(closeOrMinimizeComposer());
       }
     }
 

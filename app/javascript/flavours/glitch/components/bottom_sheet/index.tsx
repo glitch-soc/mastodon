@@ -4,7 +4,6 @@ import { useLayoutEffect, useRef } from 'react';
 import classNames from 'classnames';
 
 import { useBodyScrollLock } from '@/flavours/glitch/hooks/useBodyScrollLock';
-import { useCloseOnHistoryBack } from '@/flavours/glitch/hooks/useCloseOnHistoryBack';
 import { useMergedRefs } from '@/flavours/glitch/hooks/useMergedRefs';
 import { useOnClickOutside } from '@/flavours/glitch/hooks/useOnClickOutside';
 import { useScrollSensor } from '@/flavours/glitch/hooks/useScrollSensor';
@@ -28,8 +27,6 @@ export const BottomSheet: React.FC<BottomSheetProps> = ({
   const contentRef = useRef<HTMLDivElement>(null);
 
   useBodyScrollLock();
-
-  useCloseOnHistoryBack(onClose, { ignoreFocus: true });
 
   useLayoutEffect(() => {
     const dialog = dialogRef.current;

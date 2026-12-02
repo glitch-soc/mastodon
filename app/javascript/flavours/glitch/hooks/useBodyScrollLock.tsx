@@ -10,7 +10,7 @@ import {
   useAppSelector,
 } from 'flavours/glitch/store';
 
-const getShouldLockBodyScroll = createAppSelector(
+export const getShouldLockBodyScroll = createAppSelector(
   [
     (state) => state.scrollLockStack.stack.length > 0,
     (state) => state.navigation.isMobileMenuOpen,

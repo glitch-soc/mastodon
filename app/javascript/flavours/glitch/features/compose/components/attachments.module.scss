@@ -49,6 +49,7 @@
   @include mixins.type-body-compact;
 
   position: absolute;
+  color: var(--color-text-on-media);
   z-index: 3;
   display: flex;
   align-items: center;
@@ -90,6 +91,10 @@
   box-sizing: border-box;
   flex-grow: 1;
   height: var(--height);
+}
+
+.audioAltButton {
+  flex-shrink: 0;
 }
 
 // Polls
