@@ -9,6 +9,7 @@ import {
   ShieldStarIcon,
   CompassIcon,
   MagnifyingGlassIcon,
+  UserPlusIcon,
 } from '@phosphor-icons/react';
 
 import { Callout } from '@/flavours/glitch/components/callout/redesign';
@@ -32,6 +33,7 @@ import { NavigationHeader } from './header';
 import {
   useCustomFeeds,
   useFollowedHashtags,
+  useFollowRequestsCount,
   usePublicFeedsLink,
 } from './hooks';
 import { ListSection } from './list_section';
@@ -97,6 +99,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
 
   const isManager = canManageReports(permissions);
   const isAdmin = canViewAdminDashboard(permissions);
+  const followRequestsCount = useFollowRequestsCount({ fetch: signedIn });
 
   const { customFeeds } = useCustomFeeds();
   const { followedHashtags } = useFollowedHashtags();
@@ -155,6 +158,18 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 defaultMessage='Saved Posts'
               />
             </NavigationLink>
+            {followRequestsCount > 0 && (
+              <NavigationLink
+                to='/follow_requests'
+                icon={UserPlusIcon}
+                badgeCount={followRequestsCount}
+              >
+                <FormattedMessage
+                  id='navigation_bar.follow_requests'
+                  defaultMessage='Follow Requests'
+                />
+              </NavigationLink>
+            )}
 
             <ListSection
               id='custom-feeds'
