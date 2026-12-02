@@ -4805,7 +4805,27 @@ img.modal-warning {
   img {
     height: 100%;
     width: 100%;
-    object-fit: contain;
+  }
+
+  img {
+    object-fit: cover;
+  }
+
+  &:focus {
+    outline: none;
+    border-radius: inherit;
+  }
+
+  // Double focus outline for better visibility on photos
+  &:focus-visible::after {
+    content: '';
+    position: absolute;
+    inset: 2px;
+    z-index: 1;
+    border-radius: inherit;
+    border: 2px solid var(--color-text-inverted);
+    outline: 2px solid var(--color-bg-inverted);
+    pointer-events: none;
   }
 }
 
@@ -4835,26 +4855,8 @@ img.modal-warning {
 .media-gallery__item-gifv-thumbnail {
   cursor: pointer;
   height: 100%;
+  object-fit: cover;
   width: 100%;
-  object-fit: contain;
-  user-select: none;
-
-  &:focus {
-    outline: none;
-    border-radius: inherit;
-  }
-
-  // Double focus outline for better visibility on photos
-  &:focus-visible::after {
-    content: '';
-    position: absolute;
-    inset: 2px;
-    z-index: 1;
-    border-radius: inherit;
-    border: 2px solid var(--color-text-inverted);
-    outline: 2px solid var(--color-bg-inverted);
-    pointer-events: none;
-  }
 }
 
 /* End Media Gallery */
@@ -5032,22 +5034,13 @@ img.modal-warning {
   outline-offset: -1px;
   z-index: 2;
 
-  // TODO: might be able to delete this block
-  .detailed-status & {
-    width: 100%;
-    height: 100%;
-  }
-
   @container (width > 500px) {
     max-height: var(--max-media-height-large);
   }
 
   video {
     display: block;
-    max-width: 100vw; // TODO: might be able to delete this
-    max-height: 80vh; // TODO: might be able to delete this
     z-index: -2;
-    position: relative; // TODO: might be able to delete this
   }
 
   &.fullscreen {
@@ -5059,17 +5052,9 @@ img.modal-warning {
     border-radius: 0;
 
     video {
-      max-width: 100% !important; // TODO: might be able to delete this
-      max-height: 100% !important; // TODO: might be able to delete this
       width: 100% !important;
       height: 100% !important;
       outline: 0;
-    }
-  }
-
-  &.inline {
-    video {
-      object-fit: contain;
     }
   }
 
@@ -5434,6 +5419,8 @@ img.modal-warning {
     text-align: center;
     text-decoration: none;
     position: relative;
+    width: 100%;
+    white-space: nowrap;
 
     &.active {
       color: var(--color-text-primary);
@@ -5811,8 +5798,8 @@ noscript {
     padding-inline-end: 15px;
     overflow: hidden;
 
-    .status__content {
-      margin: 0;
+    a {
+      overflow-wrap: anywhere;
     }
   }
 }
@@ -7104,7 +7091,6 @@ noscript {
   color: var(--color-text-inverted);
   background: var(--color-bg-inverted);
   backdrop-filter: blur(8px);
-  border: 1px solid var(--color-border-on-bg-inverted);
   border-radius: 8px;
   box-shadow:
     0 10px 15px -3px var(--color-shadow-primary),

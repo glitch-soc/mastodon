@@ -14,10 +14,12 @@ import {
   BellSlashIcon,
   HandWavingIcon,
   SlidersHorizontalIcon,
+  UserPlusIcon,
 } from '@phosphor-icons/react';
 
 import { openModal } from '@/flavours/glitch/actions/modal';
 import { Avatar } from '@/flavours/glitch/components/avatar';
+import { Badge } from '@/flavours/glitch/components/badge';
 import { DisplayName } from '@/flavours/glitch/components/display_name';
 import { useAccountHandle } from '@/flavours/glitch/components/display_name/default';
 import {
@@ -39,7 +41,8 @@ import classes from './account_menu_items.module.scss';
 
 export const AccountMenuItems: React.FC<{
   context?: 'default' | 'mobile';
-}> = ({ context = 'default' }) => {
+  followRequestsCount?: number;
+}> = ({ context = 'default', followRequestsCount = 0 }) => {
   const dispatch = useAppDispatch();
   const { accountId } = useIdentity();
   const account = useAccount(accountId);
@@ -100,12 +103,28 @@ export const AccountMenuItems: React.FC<{
       </MenuItemLink>
 
       {context === 'mobile' && (
-        <MenuItemLink to='/bookmarks' icon={BookmarkSimpleIcon}>
-          <FormattedMessage
-            id='navigation_bar.saved_posts'
-            defaultMessage='Saved Posts'
-          />
-        </MenuItemLink>
+        <>
+          <MenuItemLink to='/bookmarks' icon={BookmarkSimpleIcon}>
+            <FormattedMessage
+              id='navigation_bar.saved_posts'
+              defaultMessage='Saved Posts'
+            />
+          </MenuItemLink>
+          {followRequestsCount > 0 && (
+            <MenuItemLink
+              to='/follow_requests'
+              icon={UserPlusIcon}
+              trailingContent={
+                <Badge variant='accent' label={followRequestsCount} />
+              }
+            >
+              <FormattedMessage
+                id='navigation_bar.follow_requests'
+                defaultMessage='Follow Requests'
+              />
+            </MenuItemLink>
+          )}
+        </>
       )}
 
       <MenuItemDivider />
