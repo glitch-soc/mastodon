@@ -3023,7 +3023,7 @@ __metadata:
     "@react-aria/utils": "npm:^3.34.1"
     "@react-spring/web": "npm:10.1.2"
     "@reduxjs/toolkit": "npm:2.14.0"
-    "@rolldown/plugin-babel": "npm:0.3.1"
+    "@rolldown/plugin-babel": "npm:0.3.2"
     "@storybook/addon-a11y": "npm:10.6.9"
     "@storybook/addon-docs": "npm:10.6.9"
     "@storybook/addon-vitest": "npm:10.6.9"
@@ -3049,7 +3049,7 @@ __metadata:
     "@types/redux-immutable": "npm:4.0.6"
     "@types/requestidlecallback": "npm:0.3.7"
     "@typescript/native": "npm:typescript@7.0.2"
-    "@unhead/react": "npm:3.5.3"
+    "@unhead/react": "npm:3.5.4"
     "@use-gesture/react": "npm:10.3.1"
     "@vitejs/plugin-legacy": "npm:8.2.4"
     "@vitejs/plugin-react": "npm:6.3.0"
@@ -3181,7 +3181,7 @@ __metadata:
     pino-pretty: "npm:13.1.3"
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: "npm:8.74.0"
-    ws: "npm:8.23.0"
+    ws: "npm:8.23.1"
   languageName: unknown
   linkType: soft
 
@@ -4272,9 +4272,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/plugin-babel@npm:0.3.1":
-  version: 0.3.1
-  resolution: "@rolldown/plugin-babel@npm:0.3.1"
+"@rolldown/plugin-babel@npm:0.3.2":
+  version: 0.3.2
+  resolution: "@rolldown/plugin-babel@npm:0.3.2"
   dependencies:
     artichokie: "npm:^0.4.5"
     picomatch: "npm:^4.0.7"
@@ -4291,7 +4291,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/ff4d1caf77e85d1337517cda0a7469b2d6f7f13c710a7723d960a4e07e7c8a6ab39e6a9726887b7089d8f32b84c717ab60f7cd52e1fe13e9278264269d82c645
+  checksum: 10c0/050e2175170e8bd0be07c7f1fbdd1a16a00fc308d9146361d47b643bb281246d6bfcd1af7cd4133860bb6c214836fb3760a70fb9e029482d0fd52f591d063ae2
   languageName: node
   linkType: hard
 
@@ -5527,21 +5527,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@unhead/bundler@npm:3.5.3":
-  version: 3.5.3
-  resolution: "@unhead/bundler@npm:3.5.3"
+"@unhead/bundler@npm:3.5.4":
+  version: 3.5.4
+  resolution: "@unhead/bundler@npm:3.5.4"
   dependencies:
     magic-string: "npm:^1.3.1"
     oxc-walker: "npm:^1.1.1"
     unplugin: "npm:^3.3.0"
   peerDependencies:
-    "@unhead/cli": ^3.5.3
+    "@unhead/cli": ^3.5.4
     "@vitejs/devtools-kit": ^0.7.6
     esbuild: ">=0.17.0"
     lightningcss: ">=1.20.0"
     oxc-parser: ">=0.98.0"
     rolldown: ">=1.0.0"
-    unhead: ^3.5.3
+    unhead: ^3.5.4
     vite: ">=6.4.6"
     webpack: ">=5.0.0"
   peerDependenciesMeta:
@@ -5561,18 +5561,18 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/593fba106db2a67d4a41e1f221da96c7c383b4fa953abcf1e8b6eba42ebea7f57f0c8a7e3b47befd32bff2b653dd050550ee66805d86b6dc0de27fe5a0a2bec5
+  checksum: 10c0/f115f844b155f48bccbf8bcd48998ff565b2ac2f2e91e87f93c2321f05a4e9f6efa46d48a5ee3798fd1e56efc0fbda16e1814de6d5c68fb5d93f10c9be2728a7
   languageName: node
   linkType: hard
 
-"@unhead/react@npm:3.5.3":
-  version: 3.5.3
-  resolution: "@unhead/react@npm:3.5.3"
+"@unhead/react@npm:3.5.4":
+  version: 3.5.4
+  resolution: "@unhead/react@npm:3.5.4"
   dependencies:
-    "@unhead/bundler": "npm:3.5.3"
+    "@unhead/bundler": "npm:3.5.4"
     magic-string: "npm:^1.3.1"
     oxc-walker: "npm:^1.1.1"
-    unhead: "npm:3.5.3"
+    unhead: "npm:3.5.4"
     unplugin: "npm:^3.3.0"
   peerDependencies:
     react: ">=19.2.4"
@@ -5583,7 +5583,7 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/45e7400831315cd6035c5178963242c623726ed9e9b4026c3d8fba09139082d65acecba52431b9418767817ac2fc54025d1cb6803d597a88027a94b937e35aa7
+  checksum: 10c0/fb8bf6efb0d3307712e0a104965c5ac468880fadf897b5f419c05edb82721bcabd8a8b8e725bf3c160a298e4157a3ec3e87e78ff1ad2596aba7688a82fe255a6
   languageName: node
   linkType: hard
 
@@ -6969,13 +6969,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -13619,9 +13619,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unhead@npm:3.5.3":
-  version: 3.5.3
-  resolution: "unhead@npm:3.5.3"
+"unhead@npm:3.5.4":
+  version: 3.5.4
+  resolution: "unhead@npm:3.5.4"
   dependencies:
     hookable: "npm:^6.1.1"
     unplugin: "npm:^3.3.0"
@@ -13630,7 +13630,7 @@ __metadata:
   peerDependenciesMeta:
     vite:
       optional: true
-  checksum: 10c0/c32b2a1e1665764eef26f71af7611fb43ba083be6a99ea06b1518af08a265d354031dc4fee1beacae5373c08c265e6794fffe80ad5ff0f438b21706fee42357e
+  checksum: 10c0/6dbd44d6629dd7703a33ec68831c28c2274eaac754f09bd919b33a623508e3e9bda95299f7d0ab96feae19701408ea6d75a6dab2825dddd3e4cc5baa940232ee
   languageName: node
   linkType: hard
 
@@ -14244,22 +14244,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.23.0":
-  version: 8.23.0
-  resolution: "ws@npm:8.23.0"
-  peerDependencies:
-    bufferutil: ^4.0.1
-    utf-8-validate: ">=5.0.2"
-  peerDependenciesMeta:
-    bufferutil:
-      optional: true
-    utf-8-validate:
-      optional: true
-  checksum: 10c0/1de9b70701c03cdb1b22abd17a1488dc6d22b4dc36a8c32b173d955356ea3634e78aea8ec734a78201dbb34f5a402d9603df32ef267bd477228cd54ae158e2f8
-  languageName: node
-  linkType: hard
-
-"ws@npm:^8.21.1, ws@npm:^8.23.0":
+"ws@npm:8.23.1, ws@npm:^8.21.1, ws@npm:^8.23.0":
   version: 8.23.1
   resolution: "ws@npm:8.23.1"
   peerDependencies:
