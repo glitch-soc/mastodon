@@ -2,6 +2,9 @@ import { useEffect } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
+import type { Map as ImmutableMap } from 'immutable';
+
+import { fetchFollowRequests } from '@/flavours/glitch/actions/accounts';
 import { fetchLists } from '@/flavours/glitch/actions/lists';
 import { fetchFollowedHashtags } from '@/flavours/glitch/actions/tags_typed';
 import { useIdentity } from '@/flavours/glitch/identity_context';
@@ -56,6 +59,28 @@ export function useNotificationsCount() {
   const { unreadAnnouncementCount } = useHasAnnouncements({ fetch: signedIn });
 
   return unreadNotificationsCount + unreadAnnouncementCount;
+}
+
+export function useFollowRequestsCount({
+  fetch = true,
+}: { fetch?: boolean } = {}) {
+  const followRequestsCount = useAppSelector(
+    (state) =>
+      (
+        state.user_lists.getIn(['follow_requests', 'items']) as
+          | ImmutableMap<string, unknown>
+          | undefined
+      )?.size ?? 0,
+  );
+  const dispatch = useAppDispatch();
+
+  useEffect(() => {
+    if (fetch) {
+      dispatch(fetchFollowRequests());
+    }
+  }, [dispatch, fetch]);
+
+  return followRequestsCount;
 }
 
 const isFediverseFeedsLinkActive = (
