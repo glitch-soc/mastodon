@@ -96,6 +96,7 @@ import { CustomHomepage } from 'flavours/glitch/features/custom_homepage';
 import '../../components/status';
 import { getNavigationSkipLinkId, SkipLinks } from './components/skip_links';
 import { FOCUS_TARGET } from '@/flavours/glitch/components/navigation_focus_target';
+import { openInlineSearch } from '@/flavours/glitch/reducers/slices/navigation';
 
 const messages = defineMessages({
   beforeUnload: { id: 'ui.beforeunload', defaultMessage: 'Your draft will be lost if you leave Mastodon.' },
@@ -531,9 +532,12 @@ class UI extends PureComponent {
     e.preventDefault();
 
     const searchField = this.node.querySelector('[data-main-search="true"]');
+    const isMiniNavVisible = this.node.querySelector('[data-mini-nav]')?.checkVisibility();
 
     if (searchField?.checkVisibility()) {
       searchField.focus();
+    } else if (isMiniNavVisible) {
+      this.props.dispatch(openInlineSearch());
     } else {
       this.props.history.push('/search', { focusTarget: FOCUS_TARGET.SEARCH });
     }
