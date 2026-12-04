@@ -26,6 +26,7 @@ search:
   strict: false
   paths:
     - app/
+    - config/initializers/simple_form.rb
     - config/navigation.rb
 
   exclude:
@@ -53,12 +54,10 @@ ignore_unused:
   - 'activerecord.errors.*'
   - '{devise,pagination,doorkeeper}.*'
   - '{date,datetime,time,number}.*'
-  - 'simple_form.{yes,no,recommended,not_recommended,overridden,glitch_only}'
   - 'simple_form.{placeholders,hints,labels}.*'
   - 'simple_form.{error_notification,required}.:'
   - 'errors.messages.*'
   - 'activerecord.errors.models.doorkeeper/*'
-  - 'errors.429'
   - 'admin.accounts.roles.*'
   - 'admin.action_logs.actions.*'
   - 'admin.reports.summary.action_preambles.*'
