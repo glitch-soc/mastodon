@@ -10,7 +10,7 @@ import { statusInteraction } from '@/flavours/glitch/actions/interactions';
 import { fetchStatus } from '@/flavours/glitch/actions/statuses';
 import { useCurrentAccountId } from '@/flavours/glitch/hooks/useAccountId';
 import { useDismissible } from '@/flavours/glitch/hooks/useDismissible';
-import { useAccountStatus } from '@/flavours/glitch/hooks/useStatus';
+import { useAccountStatus, useStatus } from '@/flavours/glitch/hooks/useStatus';
 import { quickBoosting } from '@/flavours/glitch/initial_state';
 import type {
   AccountStatusShape,
@@ -206,9 +206,23 @@ export const StatusReblogButton: React.FC<{
     [boost],
   );
 
-  const preventMenuOpenOnShiftClick = useCallback((e?: React.MouseEvent) => {
-    return !e?.shiftKey;
-  }, []);
+  const dispatch = useAppDispatch();
+  const quoteApproval = useStatus(statusId)?.quote_approval;
+
+  const handleMenuOpen = useCallback(
+    (e?: React.MouseEvent) => {
+      // Public and hashtag streams do not send personalized quote policies,
+      // so posts from these streams have `quote_approval` set to `null`.
+      // So we fetch the post again to know if it can be quoted.
+      if (!e?.shiftKey && quoteApproval === null) {
+        dispatch(
+          fetchStatus(statusId, { forceFetch: true, alsoFetchContext: false }),
+        );
+      }
+      return !e?.shiftKey;
+    },
+    [dispatch, quoteApproval, statusId],
+  );
 
   if (quickBoosting) {
     return (
@@ -232,7 +246,7 @@ export const StatusReblogButton: React.FC<{
   }
 
   return (
-    <Menu onOpen={preventMenuOpenOnShiftClick}>
+    <Menu onOpen={handleMenuOpen}>
       <MenuTrigger
         as={ToggleButton}
         size='sm'
