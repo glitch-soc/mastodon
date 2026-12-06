@@ -162,6 +162,37 @@
       background: transparent;
     }
   }
+
+  /* glitch-soc rich-text additions */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    margin-block: 16px;
+  }
+
+  h1 {
+    @include mixins.type-heading-md;
+  }
+
+  h2 {
+    @include mixins.type-heading-sm;
+  }
+
+  h3 {
+    @include mixins.type-body-lg;
+  }
+
+  sup {
+    vertical-align: super;
+    font-size: var(--fs-12);
+  }
+
+  sub {
+    vertical-align: sub;
+    font-size: var(--fs-12);
+  }
 }
 
 .readMore {
