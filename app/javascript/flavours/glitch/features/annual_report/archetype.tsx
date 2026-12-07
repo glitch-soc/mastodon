@@ -22,7 +22,7 @@ import replier from '@/images/archetypes/replier.png';
 import space_elements from '@/images/archetypes/space_elements.png';
 
 import styles from './index.module.scss';
-import { ShareButton } from './share_button';
+import { ShareReportButton } from './share_button';
 
 export const archetypeNames = defineMessages<ArchetypeData>({
   booster: {
@@ -218,7 +218,7 @@ export const Archetype: React.FC<{
           />
         </Button>
       )}
-      {isRevealed && isSelfView && <ShareButton report={report} />}
+      {isRevealed && isSelfView && <ShareReportButton report={report} />}
     </div>
   );
 };
