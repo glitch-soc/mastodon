@@ -12,8 +12,8 @@ import {
 import { expandConversations } from 'flavours/glitch/actions/conversations';
 import ScrollableList from 'flavours/glitch/components/scrollable_list';
 
-import type { TConversation } from './conversation';
 import { Conversation } from './conversation';
+import type { TConversation } from './conversation';
 
 const selectConversations = createAppSelector(
   [(state) => state.conversations],

@@ -1,7 +1,7 @@
 import { useCallback } from 'react';
 
-import type { MastodonLocationDescriptor } from './router';
 import { useAppHistory } from './router';
+import type { MastodonLocationDescriptor } from './router';
 
 interface Props extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
   to: MastodonLocationDescriptor;

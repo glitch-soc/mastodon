@@ -21,8 +21,8 @@ import {
 } from '@/flavours/glitch/store';
 import elephantUIPlane from '@/images/elephant_ui_plane.svg';
 
-import type { IAnnouncement } from './announcement';
 import { Announcement } from './announcement';
+import type { IAnnouncement } from './announcement';
 
 const announcementSelector = createAppSelector(
   [(state) => state.announcements as Map<string, List<Map<string, unknown>>>],
