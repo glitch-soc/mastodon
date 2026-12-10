@@ -3,25 +3,23 @@ import type { FC } from 'react';
 
 import { FormattedMessage } from 'react-intl';
 
-import classNames from 'classnames';
+import { PlanetIcon } from '@phosphor-icons/react';
 
 import { openModal } from '@/flavours/glitch/actions/modal';
-import { Icon } from '@/flavours/glitch/components/icon';
+import { Badge } from '@/flavours/glitch/components/badge';
+import { MenuItem } from '@/flavours/glitch/components/menu';
 import {
   createAppSelector,
   useAppDispatch,
   useAppSelector,
 } from '@/flavours/glitch/store';
-import IconPlanet from '@/images/icons/icon_planet.svg?react';
-
-import classes from './index.module.scss';
 
 const selectReportModalOpen = createAppSelector(
   [(state) => state.modal.getIn(['stack', 0, 'modalType'])],
   (modalType) => modalType === 'ANNUAL_REPORT',
 );
 
-export const AnnualReportNavItem: FC = () => {
+export const AnnualReportMenuItem: FC = () => {
   const { state, year } = useAppSelector((state) => state.annualReport);
   const active = useAppSelector(selectReportModalOpen);
 
@@ -35,19 +33,22 @@ export const AnnualReportNavItem: FC = () => {
   }
 
   return (
-    <button
-      type='button'
-      className={classNames('column-link column-link--transparent', { active })}
+    <MenuItem
+      active={active}
       onClick={handleClick}
-    >
-      <Icon icon={IconPlanet} id='wrapstodon-planet' width='24' height='24' />
-      <span>Wrapstodon {year}</span>
-      <span className={classNames('column-link__badge', classes.navItemBadge)}>
-        <FormattedMessage
-          id='annual_report.nav_item.badge'
-          defaultMessage='New'
+      icon={PlanetIcon}
+      trailingContent={
+        <Badge
+          label={
+            <FormattedMessage
+              id='annual_report.nav_item.badge'
+              defaultMessage='New'
+            />
+          }
         />
-      </span>
-    </button>
+      }
+    >
+      Wrapstodon {year}
+    </MenuItem>
   );
 };
