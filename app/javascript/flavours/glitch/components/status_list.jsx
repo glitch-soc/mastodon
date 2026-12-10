@@ -85,6 +85,7 @@ export default class StatusList extends ImmutablePureComponent {
               id={statusId}
               contextType={timelineId}
               scrollKey={this.props.scrollKey}
+              showThread
               withCounters={this.props.withCounters}
               {...statusProps}
             />
