@@ -9,8 +9,8 @@ import { A11yLiveRegion } from 'flavours/glitch/components/a11y_live_region';
 import { CalloutInline } from 'flavours/glitch/components/callout_inline';
 
 import classes from './fieldset.module.scss';
-import type { FieldStatus } from './form_field_wrapper';
 import { getFieldStatus } from './form_field_wrapper';
+import type { FieldStatus } from './form_field_wrapper';
 import formFieldWrapperClasses from './form_field_wrapper.module.scss';
 
 interface FieldsetProps {

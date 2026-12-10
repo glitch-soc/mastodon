@@ -12,8 +12,8 @@ import { IconButton } from '@/flavours/glitch/components/button';
 import type { NotificationGroupFollowRequest } from '@/flavours/glitch/models/notification_group';
 import { useAppDispatch } from '@/flavours/glitch/store';
 
-import type { LabelRenderer } from './notification_group_with_status';
 import { NotificationGroupWithStatus } from './notification_group_with_status';
+import type { LabelRenderer } from './notification_group_with_status';
 
 const messages = defineMessages({
   authorize: { id: 'follow_request.authorize', defaultMessage: 'Authorize' },

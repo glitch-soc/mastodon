@@ -8,8 +8,8 @@ import { removeColumn } from 'flavours/glitch/actions/columns';
 import { deleteList } from 'flavours/glitch/actions/lists';
 import { useAppDispatch } from 'flavours/glitch/store';
 
-import type { BaseConfirmationModalProps } from './confirmation_modal';
 import { ConfirmationModal } from './confirmation_modal';
+import type { BaseConfirmationModalProps } from './confirmation_modal';
 
 const messages = defineMessages({
   deleteTitle: {

@@ -16,8 +16,8 @@ import { useRelationship } from '@/flavours/glitch/hooks/useRelationship';
 import { selectUserListWithoutMe } from '@/flavours/glitch/selectors/user_lists';
 import { useAppDispatch, useAppSelector } from '@/flavours/glitch/store';
 
-import type { EmptyMessageProps } from '../followers/components/empty';
 import { BaseEmptyMessage } from '../followers/components/empty';
+import type { EmptyMessageProps } from '../followers/components/empty';
 import { AccountListHeader } from '../followers/components/header';
 import { AccountList } from '../followers/components/list';
 

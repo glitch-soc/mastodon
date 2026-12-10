@@ -6,8 +6,8 @@ import { StatusLikeActiveIcon } from '@/flavours/glitch/components/status/icons'
 import type { NotificationGroupFavourite } from 'flavours/glitch/models/notification_group';
 import { useAppSelector } from 'flavours/glitch/store';
 
-import type { LabelRenderer } from './notification_group_with_status';
 import { NotificationGroupWithStatus } from './notification_group_with_status';
+import type { LabelRenderer } from './notification_group_with_status';
 
 const messages = defineMessages({
   like: {
