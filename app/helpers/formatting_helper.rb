@@ -82,6 +82,14 @@ module FormattingHelper
     ]
   end
 
+  def email_subscription_notification_title(statuses, account)
+    if statuses.one?
+      t 'email_subscription_mailer.notification.title.singular', excerpt: truncate(statuses.first.text, length: EmailSubscriptionMailer::STATUS_EXCERPT_LENGTH)
+    else
+      t 'email_subscription_mailer.notification.title.plural', name: display_name(account)
+    end
+  end
+
   def rss_content_postroll(status)
     return unless status.preloadable_poll
 
@@ -97,5 +105,17 @@ module FormattingHelper
       end,
       tag.br
     )
+  end
+
+  def appeal_explanation(appeal)
+    t 'admin_mailer.new_appeal.body',
+      action_taken_by: appeal.strike.account.username,
+      date: l(appeal.strike.created_at, format: :with_time_zone),
+      target: appeal.account.username,
+      type: appeal_strike_action_type(appeal.strike)
+  end
+
+  def appeal_strike_action_type(strike)
+    t "admin_mailer.new_appeal.actions.#{strike.action}"
   end
 end

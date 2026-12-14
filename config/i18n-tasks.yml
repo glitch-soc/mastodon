@@ -36,17 +36,7 @@ search:
     - 'I18n::Tasks::Scanners::AstMatchers::DefaultI18nSubjectMatcher'
 
 ignore_missing:
-  - 'activemodel.errors.*'
-  - 'activerecord.attributes.*'
-  - 'activerecord.errors.*'
-  - '{pagination,doorkeeper}.*'
-  - '{date,datetime,time,number}.*'
-  - 'errors.messages.*'
-  - 'activerecord.errors.models.doorkeeper/*'
-  - 'sessions.{browsers,platforms}.*'
-  - 'application_mailer.salutation'
-  - 'errors.500'
-  - 'auth.providers.*'
+  - 'date.order' # From rails-i18n, used in DOB input
 
 ignore_unused:
   - 'activerecord.attributes.*'
@@ -56,13 +46,10 @@ ignore_unused:
   - 'simple_form.{hints,labels}.*'
   - 'simple_form.{required}.:'
   - 'errors.messages.*'
-  - 'admin_mailer.new_appeal.actions.*'
   - 'themes.*'
-  - 'email_subscription_mailer.notification.*' # View uses ternary key selection
   - 'notification_mailer.admin.*' # Used in Notification::PROPERTIES
   - 'preferences.other' # some locales are missing other keys, therefore leading i18n-tasks to detect `preferences` as plural and not finding use
   - 'admin.terms_of_service.generate' # temporarily disabled
-  - 'accounts.api_errors.{2fa_required,account_deleted,account_suspended,login_disabled,memorial,pending_approval,pending_confirmation}'
 
 ignore_inconsistent_interpolations:
   - '*.one'
