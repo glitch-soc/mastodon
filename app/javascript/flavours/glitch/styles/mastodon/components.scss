@@ -4492,10 +4492,10 @@ img.modal-warning {
 
 .media-gallery__item__badges {
   position: absolute;
-  bottom: 8px;
-  inset-inline-end: 8px;
+  bottom: var(--space-2);
+  inset-inline-end: var(--space-2);
   display: flex;
-  gap: 2px;
+  gap: var(--space-half);
   pointer-events: none;
 }
 
