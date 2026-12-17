@@ -241,7 +241,7 @@ export const StatusReblogButton: React.FC<{
         }}
         onClick={handleShiftClick}
         leadingIcon={boost.icon}
-        className={boostSpin ? classes.boostSpin : undefined}
+        className={classNames(className, boostSpin && classes.boostSpin)}
         onAnimationEnd={handleBoostAnimationEnd}
       >
         {children}
