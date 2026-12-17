@@ -4,15 +4,24 @@ class Admin::Fasp::RegistrationsController < Admin::BaseController
   before_action :set_provider
 
   def new
-    authorize [:admin, @provider], :create?
+    authorize [:admin, :fasp, :provider], :create?
   end
 
   def create
-    authorize [:admin, @provider], :create?
+    authorize [:admin, :fasp, :provider], :create?
 
-    @provider.update_info!(confirm: true)
+    options = {}
+    if Fasp::EnableProviderService.new.perform(@provider)
+      if @provider.in_use?
+        options[:notice] = t('admin.fasp.providers.enabled')
+      elsif @provider.registration_url
+        options[:alert] = t('admin.fasp.providers.manual_registration_required')
+      end
+    else
+      options[:alert] = t('admin.fasp.providers.enabling_failed')
+    end
 
-    redirect_to edit_admin_fasp_provider_path(@provider)
+    redirect_to admin_fasp_providers_path, **options
   end
 
   private

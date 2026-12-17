@@ -1,19 +1,18 @@
 - content_for :page_title do
-  = t('admin.fasp.providers.registrations.title')
+  = t('admin.fasp.providers.enable_provider')
 
-%p= t('admin.fasp.providers.registrations.description')
+= form_with url: admin_fasp_provider_registration_path(@provider), class: 'simple_form' do |f|
+  %p.lead= t('admin.fasp.providers.manual_registration_successful')
 
-%table.table.inline-table
-  %tbody
-    %tr
-      %th= t('admin.fasp.providers.name')
-      %td= @provider.name
-    %tr
-      %th= t('admin.fasp.providers.public_key_fingerprint')
-      %td
-        %code= @provider.provider_public_key_fingerprint
+  %table.table
+    %tbody
+      %tr
+        %th= Fasp::Provider.human_attribute_name(:name)
+        %td= @provider.name
+      %tr
+        %th= Fasp::Provider.human_attribute_name(:base_url)
+        %td= @provider.base_url
 
-= form_with url: admin_fasp_provider_registration_path(@provider), class: :simple_form do |f|
   .actions
-    = link_to t('admin.fasp.providers.registrations.reject'), admin_fasp_provider_path(@provider), data: { method: :delete }, class: 'btn negative'
-    = f.button t('admin.fasp.providers.registrations.confirm'), type: :submit, class: 'btn'
+    = link_to t('admin.fasp.providers.back_to_list'), admin_fasp_providers_path, class: 'btn button button-secondary'
+    = f.submit t('admin.fasp.providers.enable'), class: 'btn button'
