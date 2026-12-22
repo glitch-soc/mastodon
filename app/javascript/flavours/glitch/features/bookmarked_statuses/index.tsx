@@ -1,6 +1,6 @@
 import { useEffect, useCallback } from 'react';
 
-import { defineMessages, useIntl, FormattedMessage } from 'react-intl';
+import { useIntl, FormattedMessage } from 'react-intl';
 
 import { Helmet } from '@unhead/react/helmet';
 
@@ -22,11 +22,6 @@ import {
 import StatusList from 'flavours/glitch/components/status_list';
 import { getStatusList } from 'flavours/glitch/selectors';
 import { useAppDispatch, useAppSelector } from 'flavours/glitch/store';
-
-const messages = defineMessages({
-  heading: { id: 'column.bookmarks', defaultMessage: 'Bookmarks' },
-  heading_redesign: { id: 'column.saved_posts', defaultMessage: 'Saved Posts' },
-});
 
 const Bookmarks: React.FC<{
   columnId: string;
@@ -77,18 +72,25 @@ const Bookmarks: React.FC<{
     />
   );
 
+  const title = intl.formatMessage({
+    id: 'column.saved_posts',
+    defaultMessage: 'Saved Posts',
+  });
+
   return (
-    <Column
-      bindToDocument={!multiColumn}
-      label={intl.formatMessage(messages.heading)}
-    >
+    <Column bindToDocument={!multiColumn} label={title}>
       <ColumnHeader
-        title={intl.formatMessage(messages.heading_redesign)}
+        title={title}
         withBackButton={multiColumn && !pinned && 'auto'}
         extraButtons={
           multiColumn && (
             <ColumnSettingsMenu
-              labelPrefix={intl.formatMessage(messages.heading_redesign)}
+              label={
+                <FormattedMessage
+                  id='column.settings'
+                  defaultMessage='Column Settings'
+                />
+              }
             >
               <MultiColumnMenuItems
                 pinned={pinned}
@@ -113,7 +115,7 @@ const Bookmarks: React.FC<{
       />
 
       <Helmet>
-        <title>{intl.formatMessage(messages.heading_redesign)}</title>
+        <title>{title}</title>
         <meta name='robots' content='noindex' />
       </Helmet>
     </Column>

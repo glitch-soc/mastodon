@@ -2489,41 +2489,41 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@floating-ui/core@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@floating-ui/core@npm:1.8.0"
+"@floating-ui/core@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/core@npm:1.8.1"
   dependencies:
-    "@floating-ui/utils": "npm:^0.2.12"
-  checksum: 10c0/cece958f6fab0f8cd7740cd57988c4f8bc5356dca39dd4c093433d44c91952c3a02c7a54d93d7ed6c078b6544d531a29f66621d2839c8bfbb4467dca6aed7df0
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10c0/62b7230b339a854dc66145e973d623fe31388bddb46438919fc2fed57373c0d6898ab5c112647f8e84df7a9f6356bf5593e1aca3afe2bd49f8e7f805dd30689d
   languageName: node
   linkType: hard
 
-"@floating-ui/dom@npm:^1.0.1, @floating-ui/dom@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@floating-ui/dom@npm:1.8.0"
+"@floating-ui/dom@npm:^1.0.1, @floating-ui/dom@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/dom@npm:1.8.1"
   dependencies:
-    "@floating-ui/core": "npm:^1.8.0"
-    "@floating-ui/utils": "npm:^0.2.12"
-  checksum: 10c0/c32b2de7a596b69cfffa909c7028825e14f6319be1b45da529f8943c89fe16b75a49c214e800c87ded3f172353d3b99163d50072f11410488e756961b7b629cc
+    "@floating-ui/core": "npm:^1.8.1"
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10c0/ca5f3e74df2778b1af3153b41ef1aa6b617b721c3fb7d0ebf9449ebf904dc17877be36f5bad3f246ebb3d84a685c749d2bb8786962185338a7dd715fd94c940c
   languageName: node
   linkType: hard
 
-"@floating-ui/react-dom@npm:2.1.9":
-  version: 2.1.9
-  resolution: "@floating-ui/react-dom@npm:2.1.9"
+"@floating-ui/react-dom@npm:2.1.10":
+  version: 2.1.10
+  resolution: "@floating-ui/react-dom@npm:2.1.10"
   dependencies:
-    "@floating-ui/dom": "npm:^1.8.0"
+    "@floating-ui/dom": "npm:^1.8.1"
   peerDependencies:
     react: ">=16.8.0"
     react-dom: ">=16.8.0"
-  checksum: 10c0/9fa9851069738cb9591a1ab2da16e257f193eae5fd2d6d48ad0b1e73f3c049929b6805c5ad43d4af3c1da63c60b215b0ee4651a1fe5caeb80e66d9d423744348
+  checksum: 10c0/284f82e496daef835228000845ae45c9a8dedb2de8d6c7ea7b905324e63fbfd8e6b16610d51f23d5d738d0cea78753f3f285a74f4b2c7bad76d463296b329ff8
   languageName: node
   linkType: hard
 
-"@floating-ui/utils@npm:^0.2.12":
-  version: 0.2.12
-  resolution: "@floating-ui/utils@npm:0.2.12"
-  checksum: 10c0/bb910b90d56991a62011afaf5f8e0c4b7fb6dab69403f4dd17fbd6eb25560b28d533dff9791f270b4f459852e9006a1077b5d73cbedb5e34d9424afc6a828314
+"@floating-ui/utils@npm:^0.2.13":
+  version: 0.2.13
+  resolution: "@floating-ui/utils@npm:0.2.13"
+  checksum: 10c0/5ffdfb0ccf34e078fb255fda8a424dd88f2e1e22fd626ea61a624056eaa669e17b62a5288c9919ba0f30a1807cd499d1648c2b3a5e0fa07c241639ff3e27836e
   languageName: node
   linkType: hard
 
@@ -2984,7 +2984,7 @@ __metadata:
     "@dnd-kit/sortable": "npm:10.0.0"
     "@dnd-kit/utilities": "npm:3.2.2"
     "@eslint/js": "npm:9.39.5"
-    "@floating-ui/react-dom": "npm:2.1.9"
+    "@floating-ui/react-dom": "npm:2.1.10"
     "@formatjs/cli": "npm:6.14.4"
     "@formatjs/intl-durationformat": "npm:^0.13.1"
     "@formatjs/intl-pluralrules": "npm:7.2.1"
@@ -3036,7 +3036,7 @@ __metadata:
     axios: "npm:1.22.0"
     babel-plugin-transform-react-remove-prop-types: "npm:0.4.24"
     blurhash: "npm:2.0.5"
-    chromatic: "npm:18.17.0"
+    chromatic: "npm:19.0.1"
     classnames: "npm:2.5.1"
     cocoon-js-vanilla: "npm:1.5.1"
     color-blend: "npm:4.0.0"
@@ -3079,7 +3079,7 @@ __metadata:
     msw-storybook-addon: "npm:3.0.3"
     oxfmt: "npm:0.82.0"
     path-complete-extname: "npm:1.0.0"
-    playwright: "npm:1.66.0"
+    playwright: "npm:1.66.1"
     postcss-preset-env: "npm:11.6.3"
     prop-types: "npm:15.8.1"
     punycode: "npm:2.3.1"
@@ -3145,7 +3145,7 @@ __metadata:
     dotenv: "npm:18.0.10"
     express: "npm:5.3.0"
     globals: "npm:17.14.0"
-    ioredis: "npm:6.1.1"
+    ioredis: "npm:6.2.0"
     jsdom: "npm:31.2.0"
     pg: "npm:8.23.1"
     pg-connection-string: "npm:2.14.1"
@@ -3154,7 +3154,7 @@ __metadata:
     pino-pretty: "npm:13.1.3"
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: "npm:8.74.0"
-    ws: "npm:8.23.2"
+    ws: "npm:8.23.3"
   languageName: unknown
   linkType: soft
 
@@ -6669,9 +6669,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.17.0":
-  version: 18.17.0
-  resolution: "chromatic@npm:18.17.0"
+"chromatic@npm:19.0.1":
+  version: 19.0.1
+  resolution: "chromatic@npm:19.0.1"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -6694,7 +6694,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/1f7fd8eda20a1e279ca4b61311c2ff8e2a4c9634d44624f64e67626053b8f0c2410e27ad0f0086a47662c244e17030fd98d07545b969c87e1779426608835b3b
+  checksum: 10c0/7ca530f0645789e6f7276720c26e4612d56472918527e9b347a709375ad8ca4a41e9dadcc0dd98a80e8f2c1791ae49d16643ea7739bdbae6f8868e1577d6c9b3
   languageName: node
   linkType: hard
 
@@ -8884,16 +8884,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ioredis@npm:6.1.1":
-  version: 6.1.1
-  resolution: "ioredis@npm:6.1.1"
+"ioredis@npm:6.2.0":
+  version: 6.2.0
+  resolution: "ioredis@npm:6.2.0"
   dependencies:
     "@ioredis/commands": "npm:2.4.0"
     debug: "npm:4.4.3"
     denque: "npm:2.1.0"
     redis-errors: "npm:1.2.0"
     standard-as-callback: "npm:2.1.0"
-  checksum: 10c0/994de9b9d88db5b790696b3955892fe8811bbede282835476b1dbeca96a73490597bdf8ee2f978ec7706410ebc425dd280a81ccffb754e5c588daf54a98e8674
+  checksum: 10c0/3fc0f96855f9c136aaf5a5dd01fcfc9fcb2756d1a202a7e42199b69df89fc675945c32411678f311a449b92ac7c66b1acadd987856bf277234302173198d1191
   languageName: node
   linkType: hard
 
@@ -10948,23 +10948,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright-core@npm:1.66.0"
+"playwright-core@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright-core@npm:1.66.1"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/10db7b6261ce140aed0be988c7d461e7c07b3d280f3a1c8b2c08c9fc8adb95ac3b4a211c6a43be1b84f2f373c9fff6a7d43c7df90dd08ae60dc2bdef99a1af5d
+  checksum: 10c0/756f1267b1f2d280dce04b21779852c4f39654f42da74270fa3123145a732c44077574f204f7bbc979e54fac8a75ebbf884372b5e1885f07fc2f763b66d55d9b
   languageName: node
   linkType: hard
 
-"playwright@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright@npm:1.66.0"
+"playwright@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright@npm:1.66.1"
   dependencies:
-    playwright-core: "npm:1.66.0"
+    playwright-core: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c0/5d1747bb6f1a51cd0b684ee2f9cdd78c4146e166a9e2619066c66b14fbfc76d15faa4bd744c02ca16a3a9d4e4c39c1541e1d6cc84c37116dbaf25d6c68678932
+  checksum: 10c0/e1083bd9909303333a81b134ed51b11d0f8c8784cc3a5625103b0f7c0eb182bdd67802367c8270680de857e63dc52b809016d4a998f480c1ca8f1334bf112456
   languageName: node
   linkType: hard
 
@@ -14200,9 +14200,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.23.2, ws@npm:^8.21.1, ws@npm:^8.23.0":
-  version: 8.23.2
-  resolution: "ws@npm:8.23.2"
+"ws@npm:8.23.3, ws@npm:^8.21.1, ws@npm:^8.23.0":
+  version: 8.23.3
+  resolution: "ws@npm:8.23.3"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -14211,7 +14211,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/ed6dbe8af82a68ee3cd4229ad39cd2f292543e179d0625cdb937bcc7aa9ac1978c03379c62656ed1e70c9034ad87daa839b2e2bc835bf3249ec16800addf084e
+  checksum: 10c0/ca3dae11b6a6d2f053b094c5bf3d5ecf870b6ffb871229a0e7222a52859e0e6fc67724e45c357ada3dc8a08bddcee85b38d7551be56df28516926adb4a6e1d75
   languageName: node
   linkType: hard
 

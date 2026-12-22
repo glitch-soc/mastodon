@@ -7,7 +7,6 @@ import { Helmet } from '@unhead/react/helmet';
 import { NavLink } from 'react-router-dom';
 
 import { useIdentity } from '@/flavours/glitch/identity_context';
-import PublicIcon from '@/material-icons/400-24px/public.svg?react';
 import { addColumn } from 'flavours/glitch/actions/columns';
 import { changeSetting } from 'flavours/glitch/actions/settings';
 import { connectPublicStream, connectCommunityStream } from 'flavours/glitch/actions/streaming';
@@ -25,17 +24,8 @@ import { MultiColumnMenuItems } from '@/flavours/glitch/components/column_header
 import { MenuItemCheckbox } from '@/flavours/glitch/components/menu';
 
 const messages = defineMessages({
-  title: { id: 'column.firehose', defaultMessage: 'Live feeds' },
-  title_local: {
-    id: 'column.firehose_local',
-    defaultMessage: 'Live feed for this server',
-  },
-  title_singular: {
-    id: 'column.firehose_singular',
-    defaultMessage: 'Live feed',
-  },
-  title_redesign: { id: 'tabs_bar.public_feeds', defaultMessage: 'Public Feeds' },
-  title_singular_redesign: { id: 'tabs_bar.public_feed', defaultMessage: 'Public Feed' },
+  title: { id: 'tabs_bar.public_feeds', defaultMessage: 'Public Feeds' },
+  title_singular: { id: 'tabs_bar.public_feed', defaultMessage: 'Public Feed' },
   filter_regex: { id: 'home.column_settings.filter_regex', defaultMessage: 'Filter out by regular expressions' },
 });
 
@@ -193,17 +183,24 @@ const Firehose = ({ feedType, multiColumn }) => {
   const canOnlyViewSingleFeed = canViewLocalFeed !== canViewRemoteFeed;
 
   const title = canOnlyViewSingleFeed
-    ? intl.formatMessage(messages.title_singular_redesign)
-    : intl.formatMessage(messages.title_redesign);
+    ? intl.formatMessage(messages.title_singular)
+    : intl.formatMessage(messages.title);
 
   return (
-    <Column bindToDocument={!multiColumn} label={intl.formatMessage(messages.title)}>
+    <Column bindToDocument={!multiColumn} label={title}>
       <ColumnHeader
         title={title}
         withBackButton={multiColumn && 'auto'}
         withUnreadMarker={hasUnread}
         extraButtons={
-          <ColumnSettingsMenu labelPrefix={intl.formatMessage(messages.title_redesign)}>
+          <ColumnSettingsMenu
+            label={
+              <FormattedMessage
+                id='column.public_feeds_settings'
+                defaultMessage='Public Feed Settings'
+              />
+            }
+          >
             <FirehoseSettingsMenuItems />
             {multiColumn && (
               <MultiColumnMenuItems onPin={handlePin} />
@@ -241,7 +238,7 @@ const Firehose = ({ feedType, multiColumn }) => {
       />
 
       <Helmet>
-        <title>{intl.formatMessage(messages.title)}</title>
+        <title>{title}</title>
         <meta name='robots' content='noindex' />
       </Helmet>
     </Column>
