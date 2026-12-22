@@ -2644,13 +2644,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@formatjs/intl-pluralrules@npm:7.2.1":
-  version: 7.2.1
-  resolution: "@formatjs/intl-pluralrules@npm:7.2.1"
+"@formatjs/intl-pluralrules@npm:7.2.2":
+  version: 7.2.2
+  resolution: "@formatjs/intl-pluralrules@npm:7.2.2"
   dependencies:
     "@formatjs/bigdecimal": "npm:0.2.12"
     "@formatjs/intl-localematcher": "npm:0.10.4"
-  checksum: 10c0/db473ceeeb7b24295d2eb6b1c6db49df5b625e3bd245fb198f1198264557300202093b39d044456a5ea4de6501a1856140428be8f2979d2658f28e57b8fd05a1
+  checksum: 10c0/59f8506307060acf5f5fa1767ab59f6a03059ae5f04d2c2675d31ebd8121379bb8dac43476f23d5d0218084186035d16e20a525bc034976ec10fe8bffa60b61a
   languageName: node
   linkType: hard
 
@@ -2987,7 +2987,7 @@ __metadata:
     "@floating-ui/react-dom": "npm:2.1.10"
     "@formatjs/cli": "npm:6.14.4"
     "@formatjs/intl-durationformat": "npm:^0.13.1"
-    "@formatjs/intl-pluralrules": "npm:7.2.1"
+    "@formatjs/intl-pluralrules": "npm:7.2.2"
     "@formatjs/unplugin": "npm:1.2.14"
     "@gamestdio/websocket": "npm:0.3.2"
     "@github/webauthn-json": "npm:2.1.1"
@@ -3040,7 +3040,7 @@ __metadata:
     classnames: "npm:2.5.1"
     cocoon-js-vanilla: "npm:1.5.1"
     color-blend: "npm:4.0.0"
-    core-js: "npm:3.51.0"
+    core-js: "npm:3.52.0"
     debug: "npm:4.4.3"
     delegated-events: "npm:1.1.2"
     detect-passive-events: "npm:2.0.3"
@@ -3072,7 +3072,7 @@ __metadata:
     idb: "npm:8.0.4"
     immutable: "npm:4.3.9"
     intl-messageformat: "npm:11.2.15"
-    js-yaml: "npm:5.6.0"
+    js-yaml: "npm:5.6.1"
     lint-staged: "npm:17.7.0"
     lodash: "npm:4.18.1"
     msw: "npm:3.0.9"
@@ -3154,7 +3154,7 @@ __metadata:
     pino-pretty: "npm:13.1.3"
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: "npm:8.74.0"
-    ws: "npm:8.23.3"
+    ws: "npm:8.23.4"
   languageName: unknown
   linkType: soft
 
@@ -6862,10 +6862,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"core-js@npm:3.51.0, core-js@npm:^3.51.0":
-  version: 3.51.0
-  resolution: "core-js@npm:3.51.0"
-  checksum: 10c0/1c10402cb9e8748c17327a68ba7a69e535d125cc81b63261506400681bdd814c6267c55fbc51fafd71d3094dcb25f5f41cc1bc5caba6a15118c73aec9653dd3b
+"core-js@npm:3.52.0, core-js@npm:^3.51.0":
+  version: 3.52.0
+  resolution: "core-js@npm:3.52.0"
+  checksum: 10c0/d430a98fac4f794daab7dd9be4cc6b499d6ac2ede1db28b6097276a0c1e1f651e73012b88237406da546719eb665850ebc65d4dfbaf646b5c7a0842a44157e87
   languageName: node
   linkType: hard
 
@@ -9320,14 +9320,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:5.6.0, js-yaml@npm:^5.4.1":
-  version: 5.6.0
-  resolution: "js-yaml@npm:5.6.0"
+"js-yaml@npm:5.6.1, js-yaml@npm:^5.4.1":
+  version: 5.6.1
+  resolution: "js-yaml@npm:5.6.1"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10c0/ce17a1209c69bdba8725dda4e9a2067eba89461dda23ed24cdfec7dab968b39e5fe1610c5d3cf2ab28588a2c93744ca270bbeb6f50dc618f076e5bd10c94e7fd
+  checksum: 10c0/6b73683797aa43b6cc2aacbf6ab1fb1e3e59d9731ebf83d516921ccb2c5b05f19d4ccd296be8b2d3a70d517182cf68acb69a995bc1925cdf284442b16da36fc9
   languageName: node
   linkType: hard
 
@@ -14200,9 +14200,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.23.3, ws@npm:^8.21.1, ws@npm:^8.23.0":
-  version: 8.23.3
-  resolution: "ws@npm:8.23.3"
+"ws@npm:8.23.4, ws@npm:^8.21.1, ws@npm:^8.23.0":
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -14211,7 +14211,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/ca3dae11b6a6d2f053b094c5bf3d5ecf870b6ffb871229a0e7222a52859e0e6fc67724e45c357ada3dc8a08bddcee85b38d7551be56df28516926adb4a6e1d75
+  checksum: 10c0/81233c045521475503b5d7a36d60103bdafbdbb9640ef2c6413e1f11002cc0c88271ddfe0a0df1370e4d8d2021cffeaf25bab16c01eb4b7946f1b1ab0f31b836
   languageName: node
   linkType: hard
 
