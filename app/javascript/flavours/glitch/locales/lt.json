@@ -39,7 +39,6 @@
   "firehose.column_settings.allow_local_only": "Rodyti tik vietinius įrašus skiltyje „Visi“",
   "home.column_settings.advanced": "Išplėstiniai",
   "home.column_settings.filter_regex": "Filtruoti pagal paieškos reiškiniais",
-  "home.column_settings.show_direct": "Rodyti privačius paminėjimus",
   "home.settings": "Stulpelio nustatymai",
   "keyboard_shortcuts.bookmark": "pridėti prie žymių",
   "keyboard_shortcuts.secondary_toot": "siųsti įrašą naudojant antrinį privatumo nustatymą",

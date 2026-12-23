@@ -18,7 +18,6 @@
   "firehose.column_settings.allow_local_only": "Відображати локальні повідомлення в \"Все\"",
   "home.column_settings.advanced": "Додатково",
   "home.column_settings.filter_regex": "Відфільтрувати за допомогою регулярних виразів",
-  "home.column_settings.show_direct": "Показати прямі повідомлення",
   "home.settings": "Налаштування стовпців",
   "keyboard_shortcuts.bookmark": "В закладки",
   "keyboard_shortcuts.secondary_toot": "надсилати повідомлення з використанням вторинних налаштувань конфіденційності",

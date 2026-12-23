@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Montri nurlokaj afiŝoj en \"Ĉio\"",
   "home.column_settings.advanced": "Altnivela",
   "home.column_settings.filter_regex": "Filtri per regulaj esprimoj",
-  "home.column_settings.show_direct": "Montri malpublikajn menciojn",
   "home.settings": "Agordoj de rubriko",
   "keyboard_shortcuts.bookmark": "legosignigi",
   "keyboard_shortcuts.secondary_toot": "sendi afiŝon per dua agordo de privateco",

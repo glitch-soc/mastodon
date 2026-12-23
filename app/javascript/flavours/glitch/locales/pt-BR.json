@@ -28,7 +28,6 @@
   "firehose.column_settings.allow_local_only": "Exibir publicações somente locais em \"Todas\"",
   "home.column_settings.advanced": "Avançado",
   "home.column_settings.filter_regex": "Filtrar com uma expressão regular",
-  "home.column_settings.show_direct": "Mostrar DMs",
   "home.settings": "Configurações da coluna",
   "keyboard_shortcuts.bookmark": "para marcar",
   "keyboard_shortcuts.secondary_toot": "para enviar toot usando a configuração de privacidade secundária",

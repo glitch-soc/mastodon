@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Show local-only posts in \"All\"",
   "home.column_settings.advanced": "Advanced",
   "home.column_settings.filter_regex": "Filter oot by regular expressions",
-  "home.column_settings.show_direct": "Show private mentions",
   "home.settings": "Column settins",
   "keyboard_shortcuts.bookmark": "tae bookmark",
   "keyboard_shortcuts.secondary_toot": "tae send post using secondary privacy settin",

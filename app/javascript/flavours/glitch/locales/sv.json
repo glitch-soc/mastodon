@@ -32,7 +32,6 @@
   "firehose.column_settings.allow_local_only": "Visa endast lokala inlägg i \"Alla\"",
   "home.column_settings.advanced": "Avancerat",
   "home.column_settings.filter_regex": "Filtrera bort med reguljära uttryck",
-  "home.column_settings.show_direct": "Visa privata omnämningar",
   "home.settings": "Kolumninställningar",
   "keyboard_shortcuts.bookmark": "att bokmärka",
   "keyboard_shortcuts.secondary_toot": "att skicka inlägget med sekundärhemlighetsinställningar",
