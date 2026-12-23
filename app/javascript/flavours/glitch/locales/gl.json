@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Mostrar só publicacións locais en «Todo»",
   "home.column_settings.advanced": "Avanzado",
   "home.column_settings.filter_regex": "Filtrar usando expresións regulares",
-  "home.column_settings.show_direct": "Mostrar mencións privadas",
   "home.settings": "Axustes das columnas",
   "keyboard_shortcuts.bookmark": "para marcar",
   "keyboard_shortcuts.secondary_toot": "para enviar publicación usando axuste secundario de privacidade",

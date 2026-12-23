@@ -25,7 +25,6 @@
   "federation.local_only.long": "Nie pozwól, aby ten post dotarł do innych serwerów",
   "home.column_settings.advanced": "Zaawansowane",
   "home.column_settings.filter_regex": "Filtruj, używając wyrażeń regularnych",
-  "home.column_settings.show_direct": "Pokaż wiadomości bezpośrednie",
   "home.settings": "Ustawienia kolumn",
   "keyboard_shortcuts.bookmark": "aby dodać do ulubionych",
   "keyboard_shortcuts.secondary_toot": "aby opublikować wpis używając dodatkowych ustawień prywatności",

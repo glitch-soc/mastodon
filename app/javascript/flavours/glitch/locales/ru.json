@@ -29,7 +29,6 @@
   "firehose.column_settings.allow_local_only": "Показывать нефедерируемые посты по вкладке «Все»",
   "home.column_settings.advanced": "Продвинутые настройки",
   "home.column_settings.filter_regex": "Фильтр по регулярным выражениям",
-  "home.column_settings.show_direct": "Показывать личные упоминания",
   "keyboard_shortcuts.bookmark": "добавить закладку",
   "moved_to_warning": "Этот аккаунт переехал на {moved_to_link}, и скорее всего не принимает новых подписчиков.",
   "navigation_bar.app_settings": "Настройки приложения",
