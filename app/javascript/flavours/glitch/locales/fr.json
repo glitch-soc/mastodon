@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Afficher les messages locaux dans \"Tous\"",
   "home.column_settings.advanced": "Avancé",
   "home.column_settings.filter_regex": "Filtrer par expression régulière",
-  "home.column_settings.show_direct": "Afficher les MPs",
   "home.settings": "Paramètres de la colonne",
   "keyboard_shortcuts.bookmark": "ajouter aux marque-pages",
   "keyboard_shortcuts.secondary_toot": "Envoyer le post en utilisant les paramètres secondaires de confidentialité",

@@ -29,7 +29,6 @@
   "firehose.column_settings.allow_local_only": "Mostrar mensajes solo-locales en \"Todo\"",
   "home.column_settings.advanced": "Avanzado",
   "home.column_settings.filter_regex": "Filtrar por expresiones regulares",
-  "home.column_settings.show_direct": "Mostrar mensajes directos",
   "home.settings": "Configuraciones de columna",
   "keyboard_shortcuts.bookmark": "a marcadores",
   "keyboard_shortcuts.secondary_toot": "para enviar un toot usando lac onfiguración de privacidad secundaria",

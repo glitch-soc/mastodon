@@ -39,7 +39,6 @@
   "firehose.column_settings.allow_local_only": "在「全部」顯示僅限本地的貼文",
   "home.column_settings.advanced": "進階設定",
   "home.column_settings.filter_regex": "以正規表達式進行過濾",
-  "home.column_settings.show_direct": "顯示私人提及",
   "home.settings": "欄位設定",
   "keyboard_shortcuts.bookmark": "到書籤",
   "keyboard_shortcuts.secondary_toot": "使用次要隱私設定來發布貼文",

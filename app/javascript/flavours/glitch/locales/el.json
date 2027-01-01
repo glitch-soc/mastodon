@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Εμφάνιση τοπικών αναρτήσεων σε \"Όλα\"",
   "home.column_settings.advanced": "Για προχωρημένους",
   "home.column_settings.filter_regex": "Φιλτράρισμα με χρήση κανονικών εκφράσεων (regex)",
-  "home.column_settings.show_direct": "Εμφάνιση ιδιωτικών επισημάνσεων",
   "home.settings": "Ρυθμίσεις στήλης",
   "keyboard_shortcuts.bookmark": "για να σελιδοποιήσει",
   "keyboard_shortcuts.secondary_toot": "για αποστολή τουτ χρησιμοποιώντας δευτερεύουσα ρύθμιση απορρήτου",

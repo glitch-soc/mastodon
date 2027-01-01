@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "Zeige \"nur Lokal\"-Beiträge in \"Alle\"",
   "home.column_settings.advanced": "Erweitert",
   "home.column_settings.filter_regex": "Mit regulären Ausdrücken herausfiltern",
-  "home.column_settings.show_direct": "Private Erwähnungen anzeigen",
   "home.settings": "Spalteneinstellungen",
   "keyboard_shortcuts.bookmark": "zu Lesezeichen hinzufügen",
   "keyboard_shortcuts.secondary_toot": "Toot mit sekundärer Privatsphäreeinstellung absenden",

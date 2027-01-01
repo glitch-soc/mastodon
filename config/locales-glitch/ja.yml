@@ -43,3 +43,4 @@ ja:
     use_this: これを使う
   settings:
     flavours: フレーバー
+    flavours_hint_html: 他のインターフェースのバリエーションは、設定の<a href="%{path}">フレーバー</a>から利用できます

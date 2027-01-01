@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "\"모두\" 탭에서 로컬 전용 글 보여주기",
   "home.column_settings.advanced": "고급",
   "home.column_settings.filter_regex": "정규표현식으로 필터",
-  "home.column_settings.show_direct": "DM 보여주기",
   "home.settings": "컬럼 설정",
   "keyboard_shortcuts.bookmark": "북마크",
   "keyboard_shortcuts.secondary_toot": "보조 프라이버시 설정으로 글 보내기",

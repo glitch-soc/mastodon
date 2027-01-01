@@ -33,7 +33,6 @@
   "firehose.column_settings.allow_local_only": "在“全部”中显示仅本站可见的嘟文",
   "home.column_settings.advanced": "高级",
   "home.column_settings.filter_regex": "按正则表达式筛选",
-  "home.column_settings.show_direct": "显示私信",
   "home.settings": "列表设置",
   "keyboard_shortcuts.bookmark": "到收藏夹",
   "keyboard_shortcuts.secondary_toot": "使用另一隐私设置发送嘟文",

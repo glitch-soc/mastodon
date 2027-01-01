@@ -27,7 +27,6 @@
   "firehose.column_settings.allow_local_only": "Tampilkan postingan khusus lokal di \"Semua\"",
   "home.column_settings.advanced": "Lanjutan",
   "home.column_settings.filter_regex": "Saring dengan ekspresi reguler",
-  "home.column_settings.show_direct": "Tampilkan sebutan pribadi",
   "home.settings": "Pengaturan kolom",
   "keyboard_shortcuts.bookmark": "untuk memarkahi",
   "keyboard_shortcuts.secondary_toot": "untuk mengirim toot menggunakan pengaturan privasi sekunder",
