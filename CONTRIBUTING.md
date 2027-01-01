@@ -12,6 +12,15 @@ You can submit glitch-soc-specific translations via [Crowdin](https://crowdin.co
 
 [![Crowdin](https://badges.crowdin.net/glitch-soc/localized.svg)](https://crowdin.com/project/glitch-soc)
 
+## AI policy
+
+The `glitch-soc` project does not accept contributions containing code, tests, documentation or any other type of content made with generative AI tools such as Large Language Models or stable diffusion models.
+
+This policy does not extend to _finding_ issues, such as security issues, but any finding should be verified before submitting. LLM-written reports are not accepted.
+
+Note that this policy might differ slightly from upstream's policy. As a result, code contributed upstream might not fit glitch-soc's AI policy, in which case we will generally _not_ remove the offending code in glitch-soc.
+Nonetheless, when contributing directly to `glitch-soc`, the current policy takes precedence over upstream's.
+
 ## Planning
 
 Right now a lot of the planning for this project takes place in our development Discord, or through GitHub Issues and Projects.
