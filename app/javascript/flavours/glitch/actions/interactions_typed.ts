@@ -245,12 +245,23 @@ export const statusInteraction = createAppThunk(
         if (status.reblogged) {
           void dispatch(unreblog({ statusId }));
         } else {
-          if (boostModal && !force) {
+          const missingDescriptionSetting = state.local_settings.get(
+            'confirm_boost_missing_media_description',
+          );
+          const missingMediaDescription = status.media_attachments.some(
+            (item) => !item.description,
+          );
+
+          if (
+            (boostModal && !force) ||
+            (missingDescriptionSetting && missingMediaDescription)
+          ) {
             dispatch(
               openModal({
                 modalType: 'BOOST',
                 modalProps: {
                   statusId,
+                  missingMediaDescription,
                   onReblog: (visibility: StatusVisibility) => {
                     void dispatch(reblog({ statusId, visibility }));
                   },
